@@ -6,3 +6,8 @@ Read 2
 
 Github is used to store code and share code among other things. it has a fast amount of information if you know how to access it. Working on that.
 VS code helps to write code in many different languages easier for the average coder. Then you can use ssh inside the VS Code to securely send those files
+
+
+Read 3
+
+The role of a "help desk" employee. They are essentially the face of the entire IT team working behind the scenes. They must be knowledgeable in the IT sense as well as having the customer service persona.
